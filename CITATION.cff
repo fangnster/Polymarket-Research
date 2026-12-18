@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the relevant research note alongside this collection."
+type: dataset
+title: "Polymarket Research — Event overlap and order book depth in copy trading simulations"
+authors:
+  - family-names: Fang
+    given-names: Ning
+    orcid: "https://orcid.org/0009-0007-7916-1171"
+url: "https://github.com/fangnster/Polymarket-Research"
+date-released: 2026-12-18
+keywords:
+  - prediction markets
+  - Polymarket
+  - wallet analysis
+  - historical replay
+  - market microstructure
