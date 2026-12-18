@@ -1,6 +1,6 @@
 # How reliable is the data behind a Polymarket backtest?
 
-[Ning Fang](https://fangnster.pages.dev/about/) · 18 December 2026 · [Original note](https://fangnster.pages.dev/notes/polymarket-data-quality/) · [中文](README.zh.md)
+[Ning Fang](https://fangnster.pages.dev/about/) · 18 December 2026 · [Original note](https://fangnster.pages.dev/notes/polymarket-data-quality/) · [Simplified Chinese](README.zh.md)
 
 In a [previous replay](../event-overlap/), I counted 12 markets on four games. To repeat that comparison, I first need to get from the token in a trade record to a market and find an event group for it. How often does that lookup come up empty?
 

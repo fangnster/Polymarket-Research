@@ -1,6 +1,6 @@
 # Polymarket Research · Wallet signals and trade replay
 
-[Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/polymarket/) · [中文](README.zh.md)
+[Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/polymarket/) · [Simplified Chinese](README.zh.md)
 
 **How many distinct bets would a follower actually take?** This quantitative study of copy trading examines three questions. Which trades depend on the same event? Can each record be linked to a market? How much of a trade could execute at the quoted price?
 

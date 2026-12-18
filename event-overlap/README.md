@@ -1,4 +1,4 @@
-[Polymarket Research](../README.md) · Historical replay · [中文](README.zh.md)
+[Polymarket Research](../README.md) · Historical replay · [Simplified Chinese](README.zh.md)
 
 # On Polymarket, 12 different markets came down to four games
 

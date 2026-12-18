@@ -1,4 +1,4 @@
-[Polymarket Research](../README.md) · Fictional example · [中文](README.zh.md)
+[Polymarket Research](../README.md) · Fictional example · [Simplified Chinese](README.zh.md)
 
 # What could a Polymarket follower buy at 47 cents?
 
