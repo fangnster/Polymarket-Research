@@ -2,7 +2,7 @@
 
 **一个钱包的交易涉及多少场比赛？跟单的人看到一个报价，能按这个价格买到多少份？**
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · [研究主页](https://fangnster.pages.dev/zh/research/polymarket/) · [English](README.md)
+[方宁](https://fangnster.pages.dev/zh/about/) · [研究主页](https://fangnster.pages.dev/zh/research/polymarket/) · [English](README.md)
 
 我用历史回放研究 Polymarket 上的钱包行为和跟单。看交易记录时，我会先核对两件事。几个不同的市场，可能都在押同一场比赛。屏幕上显示的最低卖价，也可能只够买到一小部分合约。
 
@@ -28,8 +28,18 @@
 
 [手算过程](order-book-example/README.zh.md) · [虚构报价表](order-book-example/fictional-depth.csv) · [网站原文](https://fangnster.pages.dev/zh/notes/replaying-a-trade/)
 
+## 03 · 每条记录都能找到对应的市场吗？
+
+**数据核查 · 2026 年 12 月 5 日至 18 日**
+
+我连续 14 天检查交易记录。每次纳入核查的挂单方和吃单方记录都能查到市场，也都有事件分组标识。即使把同一场比赛拆进了两个组，这项检查也可能通过。
+
+![每天核查的记录数介于 265,876 和 1,093,323 之间，映射率均为 100%。](data-quality/coverage.png)
+
+[核查方法和局限](data-quality/README.zh.md) · [每日数据](data-quality/coverage.csv) · [网站原文](https://fangnster.pages.dev/zh/notes/polymarket-data-quality/)
+
 ## 数据及引用
 
-[数据说明](DATA.md)列出了每张表的口径和核算方法。仓库只提供历史回放汇总和虚构示例，不报告实盘收益。核心代码、交易策略、参数和钱包记录均未公开。
+[数据说明](DATA.md)列出了每张表的口径和核算方法。仓库提供数据核查汇总、历史回放汇总和虚构示例，不报告实盘收益。核心代码、交易策略、参数和钱包记录均未公开。
 
 引用单篇研究可使用 [BibTeX](references.bib)，引用整套资料可使用 [CITATION.cff](CITATION.cff)。这是个人独立研究，与 Polymarket 官方无隶属关系。

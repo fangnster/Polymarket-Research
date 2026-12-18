@@ -19,6 +19,22 @@ The arithmetic is 20 × 0.47 + 50 × 0.49 = 33.90 dollars. The denominator for t
 
 [中文示例](https://fangnster.pages.dev/zh/notes/replaying-a-trade/)中的两行报价全部虚构。单价和累计金额以美元计，数量单位为份。累计金额为各档单价乘以数量后求和。算均价时只用两档覆盖的 70 份。此表与历史回放没有关联。
 
+## Market mapping coverage · 市场映射覆盖率
+
+[Daily audit data](data-quality/coverage.csv) · [Research note](data-quality/) · [中文说明](data-quality/README.zh.md)
+
+| Field | Interpretation | 含义 |
+|---|---|---|
+| audit_date_utc_plus_8 | Audit date in Beijing time | 北京时间的检查日 |
+| eligible_role_rows | Finalized maker and taker observations with a token ID | 已确认且代币编号非空的挂单方和吃单方记录数 |
+| mapped_role_rows | Eligible rows with a market match | 能查到市场的记录数 |
+| coverage_pct | 100 × mapped rows / eligible rows | 能查到市场的记录占比，单位为百分比 |
+| missing_event_group_keys | Distinct matched tokens lacking an event group ID | 查到市场但缺少事件分组标识的去重代币数 |
+
+Adjacent audit windows overlap. The counts describe the sample available in each window. They do not estimate unique trades or establish that the assigned groups are correct.
+
+相邻检查的时间窗口有重叠。每天的数字只描述该窗口内的样本，无法据此统计独立成交笔数或判断分组是否正确。
+
 The files support arithmetic checks and redrawing the figures. They do not contain the inputs needed to reconstruct individual trades or rerun the underlying study.
 
 这些汇总表可用于核对算术和重绘图表，无法用于还原单笔交易或重跑原始研究。

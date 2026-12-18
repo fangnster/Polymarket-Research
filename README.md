@@ -2,7 +2,7 @@
 
 **How many events are behind a wallet’s trades? How many contracts could a follower buy at the quoted price?**
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/polymarket/) · [中文](README.zh.md)
+[Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/polymarket/) · [中文](README.zh.md)
 
 I study wallet behavior and copy trading on Polymarket through historical replay. Two details can change how I read a trading record. Several markets can depend on the same game, and the best price on the screen may cover only a fraction of an order.
 
@@ -27,6 +27,16 @@ I made up a two-level order book so the arithmetic can be checked by hand. A fol
 ![Fictional depth for 100 requested contracts. Twenty are displayed at 47 cents, fifty more at 49 cents and thirty are beyond the two levels shown.](order-book-example/quoted-depth.png)
 
 [Work through the example](order-book-example/) · [Fictional depth table](order-book-example/fictional-depth.csv) · [Original note](https://fangnster.pages.dev/notes/replaying-a-trade/)
+
+## 03 · Could I find a market for every record?
+
+**Data audit · 5–18 December 2026**
+
+Across 14 daily checks, all eligible maker and taker observations mapped to a market and had an event group ID. Two contracts on the same game could still have been assigned to different groups. Both would pass this check.
+
+![The 14 checks covered between 265,876 and 1,093,323 observations each, with 100% market mapping coverage.](data-quality/coverage.png)
+
+[Method and limits](data-quality/) · [Daily counts](data-quality/coverage.csv) · [Original note](https://fangnster.pages.dev/notes/polymarket-data-quality/)
 
 ## Data and citation
 

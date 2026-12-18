@@ -2,7 +2,7 @@
 
 # Polymarket 上的 12 个不同市场，背后只有 4 场比赛
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · 2026 年 12 月 16 日 · [网站原文](https://fangnster.pages.dev/zh/notes/polymarket-event-overlap/)
+[方宁](https://fangnster.pages.dev/zh/about/) · 2026 年 12 月 16 日 · [网站原文](https://fangnster.pages.dev/zh/notes/polymarket-event-overlap/)
 
 一个市场问谁会赢，另一个市场问比分。两者各有编号，最后却要看同一场比赛的结果。我想看看，在一次短期钱包交易回放里，这种重合有多常见。
 

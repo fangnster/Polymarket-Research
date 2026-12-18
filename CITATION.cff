@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the relevant research note alongside this collection."
 type: dataset
-title: "Polymarket Research — Event overlap and order book depth in copy trading simulations"
+title: "Polymarket Research — Market mapping, event overlap and order book depth"
 authors:
   - family-names: Fang
     given-names: Ning
@@ -14,3 +14,4 @@ keywords:
   - wallet analysis
   - historical replay
   - market microstructure
+  - data quality

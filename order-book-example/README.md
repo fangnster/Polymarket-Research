@@ -2,7 +2,7 @@
 
 # What could a Polymarket follower buy at 47 cents?
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · 16 December 2026 · [Original note](https://fangnster.pages.dev/notes/replaying-a-trade/)
+[Ning Fang](https://fangnster.pages.dev/about/) · 16 December 2026 · [Original note](https://fangnster.pages.dev/notes/replaying-a-trade/)
 
 **All prices and quantities below are invented.** They illustrate a measurement error in a replay and have no connection to the historical sample in the [event study](../event-overlap/).
 

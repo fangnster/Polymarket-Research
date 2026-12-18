@@ -2,7 +2,7 @@
 
 # On Polymarket, 12 different markets came down to four games
 
-[Ning Fang, PhD](https://fangnster.pages.dev/about/) · 16 December 2026 · [Original note](https://fangnster.pages.dev/notes/polymarket-event-overlap/)
+[Ning Fang](https://fangnster.pages.dev/about/) · 16 December 2026 · [Original note](https://fangnster.pages.dev/notes/polymarket-event-overlap/)
 
 A market can ask who will win. Another can ask for the exact score. Each has its own ID, yet both settle on the same game. I wanted to see how much that distinction mattered in a short replay of wallet activity.
 

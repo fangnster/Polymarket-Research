@@ -2,7 +2,7 @@
 
 # 跟单时看到 47 美分，能买到多少份？
 
-[方宁博士](https://fangnster.pages.dev/zh/about/) · 2026 年 12 月 16 日 · [网站原文](https://fangnster.pages.dev/zh/notes/replaying-a-trade/)
+[方宁](https://fangnster.pages.dev/zh/about/) · 2026 年 12 月 16 日 · [网站原文](https://fangnster.pages.dev/zh/notes/replaying-a-trade/)
 
 **以下价格和数量全部虚构。** 我用这个例子说明一种常见的回放误差。它与[比赛分组研究](../event-overlap/README.zh.md)中的历史样本无关。
 
