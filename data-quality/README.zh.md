@@ -6,7 +6,7 @@
 
 ![连续 14 次检查中，纳入核查的记录都能对应到市场。单次最少为 12 月 13 日的 265,876 条，最多为 12 月 6 日的 1,093,323 条。](coverage-zh.png)
 
-[每日汇总 CSV](coverage.csv) · [字段说明](../DATA.md) · [下载图表 PNG](coverage-zh.png)
+[每日汇总 CSV](coverage.csv) · [字段说明](../DATA.zh.md) · [下载图表 PNG](coverage-zh.png)
 
 ## 每天查了什么？
 

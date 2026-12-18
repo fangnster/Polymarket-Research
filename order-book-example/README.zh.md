@@ -19,4 +19,4 @@
 
 这里假设报价没有撤掉，也忽略了手续费。实际订单到达前，行情还会变。只有历史成交价时，能买到的数量应当记为未知。
 
-[虚构报价 CSV](fictional-depth.csv) · [数据说明](../DATA.md) · [Polymarket 订单簿文档](https://docs.polymarket.com/market-data/prices-order-books)
+[虚构报价 CSV](fictional-depth.csv) · [数据说明](../DATA.zh.md) · [Polymarket 订单簿文档](https://docs.polymarket.com/market-data/prices-order-books)
