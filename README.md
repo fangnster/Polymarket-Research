@@ -1,42 +1,51 @@
-# Polymarket Research
-
-**How many events are behind a wallet’s trades? How many contracts could a follower buy at the quoted price?**
+# Polymarket Research · Wallet signals and trade replay
 
 [Ning Fang](https://fangnster.pages.dev/about/) · [Research homepage](https://fangnster.pages.dev/research/polymarket/) · [中文](README.zh.md)
 
-I study wallet behavior and copy trading on Polymarket through historical replay. Two details can change how I read a trading record. Several markets can depend on the same game, and the best price on the screen may cover only a fraction of an order.
+**How many distinct bets would a follower actually take?** This quantitative study of copy trading examines three questions. Which trades depend on the same event? Can each record be linked to a market? How much of a trade could execute at the quoted price?
 
-## 01 · Twelve markets, four games
+## One fill per game reduced simulated fills from 36 to 28
 
-**Historical replay · December 2026**
+The baseline replay covered **36 distinct markets**. Twelve simulated fills depended on just **four games**. Limiting each game to one fill removed eight fills, a **22.2%** reduction in the count. Estimating the change in financial exposure would also require position sizes and directions.
 
-I counted 36 simulated fills with 36 different market IDs. When I grouped them by game, four games accounted for 12 fills. Those games explain the entire difference between the two replay totals, **36 and 28**. The other 24 fills appeared in both.
+![The same 24 other fills appear in both replays. Fills on the four games fall from 12 to 4.](event-overlap/event-overlap.png)
 
-![Simulated fills by group. The four games account for 12 fills in the baseline and 4 in the comparison. The other 24 stay the same.](event-overlap/event-overlap.png)
+### Historical replay · 1–14 December 2026
 
-The count fell by 22.2%. That figure measures the change in the number of fills. To assess financial exposure I would also need the size and direction of each position.
+A winner market and a score market can settle on the same game. Grouping by event revealed four clusters of 4, 3, 3 and 2 fills. The remaining 24 fills appeared in both replays. Their independence has not been established.
+
+| Calendar used for replay | Baseline | One fill per game | Difference |
+|---|---:|---:|---:|
+| Beijing time (UTC+8) | 36 | 28 | −8 |
+| UTC | 35 | 27 | −8 |
+
+Changing the day boundary moved the totals by one fill. The eight-fill difference held under both calendars.
 
 [Read the analysis](event-overlap/) · [Counts by group](event-overlap/group-counts.csv) · [Calendar cross-check](event-overlap/replay-counts.csv) · [Original note](https://fangnster.pages.dev/notes/polymarket-event-overlap/)
 
-## 02 · How many contracts were available at 47 cents?
+## Data quality · 14 daily checks, up to 1,093,323 records per check
 
-**Worked example · All quotes and quantities are fictional**
+From 5 to 18 December 2026, **100% of eligible maker and taker records** mapped to a market in each check. All had an event group ID. Eligibility required a collected, confirmed record with a nonempty token ID.
 
-I made up a two-level order book so the arithmetic can be checked by hand. A follower wants 100 contracts. Only **20** are displayed at 47 cents. The next 50 cost 49 cents each. Together the two levels cover 70 contracts for $33.90. The cost of the remaining 30 is unknown from those levels.
+![Daily checks ranged from 265,876 to 1,093,323 records, with complete market mapping in each window.](data-quality/coverage.png)
 
-![Fictional depth for 100 requested contracts. Twenty are displayed at 47 cents, fifty more at 49 cents and thirty are beyond the two levels shown.](order-book-example/quoted-depth.png)
+**What the check establishes.** The lookup succeeded for the records examined. A game split across two event groups can still pass this test. Compare group assignments with the fixture schedule before interpreting concentration. Overlapping windows and multiple roles per trade prevent summing daily counts as unique trades.
+
+[Method and limits](data-quality/) · [Daily counts](data-quality/coverage.csv) · [Original note](https://fangnster.pages.dev/notes/polymarket-data-quality/)
+
+## Execution feasibility · What can a follower buy at 47¢?
+
+**Worked example with fictional quotes and quantities.** A follower wants 100 contracts. The best ask covers only 20 at $0.47. Another 50 at $0.49 bring the displayed total to **70 contracts for $33.90**. Pricing the remaining 30 requires more depth.
+
+![Of 100 requested contracts, 20 are offered at 47 cents, 50 at 49 cents and 30 have no visible price in the example.](order-book-example/quoted-depth.png)
 
 [Work through the example](order-book-example/) · [Fictional depth table](order-book-example/fictional-depth.csv) · [Original note](https://fangnster.pages.dev/notes/replaying-a-trade/)
 
-## 03 · Could I find a market for every record?
+## Research method and next test
 
-**Data audit · 5–18 December 2026**
-
-Across 14 daily checks, all eligible maker and taker observations mapped to a market and had an event group ID. Two contracts on the same game could still have been assigned to different groups. Both would pass this check.
-
-![The 14 checks covered between 265,876 and 1,093,323 observations each, with 100% market mapping coverage.](data-quality/coverage.png)
-
-[Method and limits](data-quality/) · [Daily counts](data-quality/coverage.csv) · [Original note](https://fangnster.pages.dev/notes/polymarket-data-quality/)
+- **Wallet analysis.** Group fills by underlying event before using market counts as a diversification signal.
+- **Point-in-time replay.** A follow-up test would restrict each decision to information available at that instant, then compare a follower’s fills under different delays and liquidity constraints.
+- **Execution quality.** Report filled quantity, average execution price and unfilled quantity separately. The public results do not establish live profitability or a repeatable wallet ranking.
 
 ## Data and citation
 
